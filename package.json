@@ -1,0 +1,1 @@
+{\n  "name": "fleet-tracker",\n  "version": "1.0.0",\n  "description": "Fleet Tracker Application",\n  "main": "src/server.ts",\n  "scripts": {\n    "start": "node src/server.ts"\n  },\n  "dependencies": {},\n  "devDependencies": {}\n}
